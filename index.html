@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gloria Wiryajaya — Campaign &amp; Storytelling Portfolio</title>
+  <meta
+    name="description"
+    content="Portofolio Gloria Wiryajaya — Digital Business Graduate (GPA 3.69). Campaign Planning, Social Listening, Copywriting & Press Release."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- FAST OPENING CURTAIN PRELOADER -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <span class="preloader-kicker">VOL. 01 · PRESSROOM &amp; STAGE</span>
+    <span class="preloader-name">Gloria Wiryajaya</span>
+    <div class="preloader-bar"><span></span></div>
+  </div>
+
+  <!-- MINIMAL TOP RAIL -->
+  <header class="top-rail" id="topRail">
+    <a href="#stage" class="rail-brand">GW / ’26</a>
+    <div class="rail-right">
+      <div class="rail-status">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span data-i18n="rail_status">Depok, ID · Open to Work</span>
+      </div>
+      <button type="button" class="rail-lang" id="langBtn">ID</button>
+    </div>
+  </header>
+
+  <!-- BOTTOM FLOATING MAGNETIC DOCK -->
+  <nav class="dock-wrap" aria-label="Primary Navigation">
+    <div class="dock" id="dock">
+      <a href="#stage" class="dock-link is-active" data-dock="stage" data-i18n="dock_stage">Stage</a>
+      <a href="#lab" class="dock-link" data-dock="lab" data-i18n="dock_lab">Copy Lab</a>
+      <a href="#stories" class="dock-link" data-dock="stories" data-i18n="dock_stories">Stories</a>
+      <a href="#archive" class="dock-link" data-dock="archive" data-i18n="dock_archive">Archive</a>
+      <a href="#contact" class="dock-link" data-dock="contact" data-i18n="dock_contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: FULL-VIEWPORT ATMOSPHERIC HERO STAGE -->
+  <section class="hero-stage" id="stage">
+    <div class="hero-sticky">
+      <img
+        src="assets/hero-backdrop.jpg"
+        alt="Atmospheric twilight backdrop"
+        class="hero-bg-img"
+        id="heroBg"
+      />
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-type-back" id="heroType">
+        <span class="hero-giant-sans">GLORIA</span>
+        <span class="hero-giant-serif">Storyteller</span>
+      </div>
+
+      <img
+        src="assets/gloria-cutout.png"
+        alt="Gloria Wiryajaya"
+        class="hero-portrait"
+        id="heroPortrait"
+      />
+
+      <div class="hero-floor-blend" aria-hidden="true"></div>
+
+      <div class="hero-meta-bar">
+        <div class="hero-meta-left">
+          <strong data-i18n="hero_role">Digital Business · UNIMED (3,69)</strong>
+          <span data-i18n="hero_sub">Campaign Planning, Social Listening, Copywriting &amp; Press Release.</span>
+        </div>
+        <div class="hero-meta-right">
+          Top 20 / 200 · Bank Indonesia Medan<br />
+          <span data-i18n="hero_scroll">Scroll to enter ↓</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VELVET DARK ZONE -->
+  <div class="zone-dark">
+    <!-- SIGNATURE FEATURE #1: INTERACTIVE "INSIGHT -> COPY" SLIDER -->
+    <section class="sec-block" id="lab">
+      <div class="wrap">
+        <div class="lab-head reveal">
+          <div>
+            <span class="kicker" data-i18n="lab_kicker">Signature Process</span>
+            <h2 class="title-lg" data-i18n-html="lab_title">From raw <em>insight</em> to campaign hook</h2>
+            <p class="lead-sub" data-i18n="lab_sub">
+              Geser slider di bawah untuk melihat bagaimana riset social listening di Threads &amp; lapangan
+              berubah menjadi sudut kampanye yang terasa dekat dan menghasilkan performa nyata.
+            </p>
+          </div>
+          <div class="lab-tabs" role="tablist">
+            <button type="button" class="lab-tab is-active" data-lab="sanbercode">AsistenKonsultan</button>
+            <button type="button" class="lab-tab" data-lab="qris">QRIS BI Medan</button>
+          </div>
+        </div>
+
+        <div class="compare-stage reveal" id="compareStage">
+          <!-- Raw Insight Layer (Left) -->
+          <div class="compare-layer layer-raw">
+            <span class="compare-badge" id="rawBadge">01 · Raw Social Listening</span>
+            <div class="compare-quote-grid">
+              <p class="compare-quote" id="rawQuote"></p>
+            </div>
+            <div class="compare-foot">
+              <span id="rawMeta"></span>
+            </div>
+          </div>
+
+          <!-- Final Campaign Copy Layer (Right, clipped dynamically) -->
+          <div class="compare-layer layer-copy" id="copyLayer">
+            <span class="compare-badge" id="copyBadge">02 · Final Campaign Angle</span>
+            <div class="compare-quote-grid">
+              <p class="compare-quote" id="copyQuote"></p>
+            </div>
+            <div class="compare-foot">
+              <span id="copyMeta"></span>
+            </div>
+          </div>
+
+          <div class="compare-handle" id="compareHandle">
+            <div class="compare-knob" aria-hidden="true">⇄</div>
+          </div>
+          <input
+            type="range"
+            min="12"
+            max="88"
+            value="50"
+            class="compare-range"
+            id="compareRange"
+            aria-label="Geser perbandingan insight ke copy"
+          />
+        </div>
+        <p class="compare-hint" data-i18n="lab_hint">DRAG SLIDER LEFT ↔ RIGHT TO COMPARE</p>
+      </div>
+    </section>
+
+    <!-- SIGNATURE FEATURE #2: 3D MAGAZINE DECK FAN -->
+    <section class="sec-block">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="kicker" data-i18n="decks_kicker">Curated Decks</span>
+          <h2 class="title-lg" data-i18n-html="decks_title">Three worlds of <em>work</em></h2>
+        </div>
+
+        <div class="decks-grid reveal">
+          <button type="button" class="deck-card" data-jump="campaign">
+            <div class="deck-fan">
+              <img src="assets/case-qris.jpg" alt="" class="fan-img fan-a" />
+              <img src="assets/case-beeswax.jpg" alt="" class="fan-img fan-b" />
+              <img src="assets/case-sanbercode.jpg" alt="Campaigns deck" class="fan-img fan-main" />
+            </div>
+            <div class="deck-meta">
+              <div>
+                <div class="deck-num">DECK 01</div>
+                <div class="deck-title">Campaigns</div>
+                <div class="deck-sub" data-i18n="d1_sub">Strategy, awareness &amp; growth</div>
+              </div>
+              <span class="deck-count">03</span>
+            </div>
+          </button>
+
+          <button type="button" class="deck-card" data-jump="content">
+            <div class="deck-fan">
+              <img src="assets/case-sanbercode.jpg" alt="" class="fan-img fan-a" />
+              <img src="assets/case-qris.jpg" alt="" class="fan-img fan-b" />
+              <img src="assets/case-beeswax.jpg" alt="Content deck" class="fan-img fan-main" />
+            </div>
+            <div class="deck-meta">
+              <div>
+                <div class="deck-num">DECK 02</div>
+                <div class="deck-title">Content &amp; IG</div>
+                <div class="deck-sub" data-i18n="d2_sub">Reels, feeds &amp; community</div>
+              </div>
+              <span class="deck-count">05</span>
+            </div>
+          </button>
+
+          <button type="button" class="deck-card" data-jump="pr">
+            <div class="deck-fan">
+              <img src="assets/case-beeswax.jpg" alt="" class="fan-img fan-a" />
+              <img src="assets/case-sanbercode.jpg" alt="" class="fan-img fan-b" />
+              <img src="assets/case-qris.jpg" alt="PR and Film deck" class="fan-img fan-main" />
+            </div>
+            <div class="deck-meta">
+              <div>
+                <div class="deck-num">DECK 03</div>
+                <div class="deck-title">PR &amp; Film</div>
+                <div class="deck-sub" data-i18n="d3_sub">Press release, festival &amp; ops</div>
+              </div>
+              <span class="deck-count">03</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- WARM EDITORIAL GALLERY ZONE -->
+  <div class="zone-light" id="lightZone">
+    <!-- FEATURED VISUAL CASE STORIES -->
+    <section id="stories">
+      <div class="wrap">
+        <div class="reveal">
+          <span class="kicker" data-i18n="st_kicker">Featured Stories</span>
+          <h2 class="title-lg" data-i18n-html="st_title">Kampanye pilihan dengan <em>dampak nyata</em></h2>
+        </div>
+
+        <div class="stories-grid reveal" id="storiesGrid"></div>
+      </div>
+    </section>
+
+    <!-- COMPLETE CAREER LEDGER (01-07) -->
+    <section class="sec-block" id="archive">
+      <div class="wrap">
+        <div class="ledger-head reveal">
+          <div>
+            <span class="kicker" data-i18n="ar_kicker">Full Index</span>
+            <h2 class="title-lg" data-i18n-html="ar_title">Arsip pengalaman <em>lengkap</em></h2>
+          </div>
+
+          <div class="filter-pills" role="tablist">
+            <button type="button" class="fp is-active" data-filter="all" data-i18n="f_all">All (7)</button>
+            <button type="button" class="fp" data-filter="campaign">Campaigns</button>
+            <button type="button" class="fp" data-filter="content">Content &amp; IG</button>
+            <button type="button" class="fp" data-filter="pr">PR &amp; Film</button>
+          </div>
+        </div>
+
+        <div class="ledger reveal" id="ledger"></div>
+      </div>
+    </section>
+
+    <!-- PROFILE, EDUCATION & TOOLKIT -->
+    <section class="sec-block">
+      <div class="wrap profile-split reveal">
+        <div>
+          <span class="kicker" data-i18n="pr_kicker">About Gloria</span>
+          <h2 class="title-lg" style="font-size: clamp(1.9rem, 3.4vw, 2.7rem);" data-i18n-html="pr_title">
+            Bisnis Digital, <em>jurnalisme</em> &amp; storytelling.
+          </h2>
+          <p style="margin-top: 1rem; color: var(--light-muted); line-height: 1.7;" data-i18n="pr_bio">
+            Lulusan S1 Bisnis Digital Universitas Negeri Medan (IPK 3,69) yang menggabungkan
+            riset audiens, copywriting, press release, dan manajemen komunitas. Pengalaman lintas
+            kampanye UMKM, Bank Indonesia Medan, logistik B2B, festival film, hingga pers kampus
+            membiasakan saya bergerak rapi di bawah tenggat ketat.
+          </p>
+
+          <div class="edu-highlight">
+            <div>
+              <strong>Universitas Negeri Medan</strong>
+              <span data-i18n="edu_sub">S1 Bisnis Digital · Agu 2022 – Mei 2026</span>
+            </div>
+            <div class="edu-score" data-i18n="edu_score">3,69</div>
+          </div>
+        </div>
+
+        <div>
+          <span class="kicker" data-i18n="sk_kicker">Core Capabilities</span>
+          <div class="light-chips">
+            <span class="l-chip">Campaign Planning</span>
+            <span class="l-chip">Copywriting</span>
+            <span class="l-chip">Social Media Storytelling</span>
+            <span class="l-chip">Press Release Writing</span>
+            <span class="l-chip">Trend Monitoring</span>
+            <span class="l-chip">Social Listening</span>
+            <span class="l-chip">Community Engagement</span>
+            <span class="l-chip">Content Calendar</span>
+            <span class="l-chip">Campaign Reporting</span>
+            <span class="l-chip">Keyword Research</span>
+            <span class="l-chip">Project Management</span>
+          </div>
+
+          <span class="kicker" data-i18n="tl_kicker">Tools &amp; Platforms</span>
+          <div class="light-chips">
+            <span class="l-chip">Canva</span>
+            <span class="l-chip">Photoshop</span>
+            <span class="l-chip">Video Editing</span>
+            <span class="l-chip">Instagram</span>
+            <span class="l-chip">Threads</span>
+            <span class="l-chip">Word &amp; Excel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECT WHATSAPP BRIEF CONTACT -->
+    <section class="sec-block" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div>
+            <span class="kicker" data-i18n="c_kicker">Let’s Talk</span>
+            <h2 class="title-lg" style="color: #fff;" data-i18n-html="c_title">
+              Siap menulis <em>kampanye</em> berikutnya?
+            </h2>
+            <p class="lead-sub" data-i18n="c_sub">
+              Terbuka untuk peluang full-time, magang, maupun proyek kampanye. Kirim pesan langsung
+              ke WhatsApp Gloria atau salin alamat email di bawah.
+            </p>
+
+            <div class="contact-meta-links">
+              <button type="button" class="cm-row" id="copyEmailBtn">
+                <small>Email</small>
+                <span>gloriawiryajayaaa123@gmail.com</span>
+              </button>
+              <a href="https://wa.me/6289513614132" target="_blank" rel="noopener noreferrer" class="cm-row">
+                <small>WhatsApp</small>
+                <span>0895 1361 4132 ↗</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/search/results/people/?keywords=Gloria%20Wiryajaya"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cm-row"
+              >
+                <small>LinkedIn</small>
+                <span>Gloria Wiryajaya ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="brief-form" id="waForm">
+            <div>
+              <label for="bfName" data-i18n="bf_name">Nama / Brand</label>
+              <input type="text" id="bfName" placeholder="Misal: Budi — Tim Marketing" data-i18n-ph="bf_name_ph" required />
+            </div>
+            <div>
+              <label for="bfTopic" data-i18n="bf_topic">Keperluan</label>
+              <input type="text" id="bfTopic" placeholder="Full-time / Internship / Campaign Brief" />
+            </div>
+            <div>
+              <label for="bfMsg" data-i18n="bf_msg">Pesan</label>
+              <textarea id="bfMsg" rows="3" placeholder="Halo Gloria, kami tertarik ngobrol soal..." data-i18n-ph="bf_msg_ph" required></textarea>
+            </div>
+            <button type="submit" class="btn-send" data-i18n="bf_send">Kirim Pesan via WhatsApp ↗</button>
+          </form>
+        </div>
+
+        <p class="site-footer-copy">© 2026 Gloria Wiryajaya · Depok, Indonesia</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- CASE DOSSIER MODAL -->
+  <div class="modal-bg" id="modalBg" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <span class="kicker" style="margin: 0;" id="modalKicker">CASE STUDY</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">×</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
